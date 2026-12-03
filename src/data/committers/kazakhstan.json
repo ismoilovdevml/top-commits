@@ -2,7 +2,7 @@
   "country": "kazakhstan",
   "title": "Kazakhstan",
   "dataAsOf": "2026-11-29 21:05:04 +0000",
-  "fetchedAt": "2026-12-01T21:13:33.884Z",
+  "fetchedAt": "2026-12-03T02:26:30.072Z",
   "public": [
     {
       "rank": 1,
@@ -173,7 +173,7 @@
       "contributions": 2246,
       "avatarUrl": "https://avatars.githubusercontent.com/u/63111101?u=a907ea9f2aafd8d38842358a13f3203eb10bfbf4&v=4&s=200",
       "company": "",
-      "organizations": "BinomTT, tgv4f"
+      "organizations": "tgv4f"
     },
     {
       "rank": 20,
@@ -1216,7 +1216,7 @@
       "name": "eekhlassov",
       "contributions": 310,
       "avatarUrl": "https://avatars.githubusercontent.com/u/126846238?u=cd32731fe3c583f7f7c097972038ebcca1fe61a1&v=4&s=200",
-      "company": "",
+      "company": "asa-tech.kz",
       "organizations": ""
     },
     {
@@ -3424,7 +3424,7 @@
       "contributions": 2246,
       "avatarUrl": "https://avatars.githubusercontent.com/u/63111101?u=a907ea9f2aafd8d38842358a13f3203eb10bfbf4&v=4&s=200",
       "company": "",
-      "organizations": "BinomTT, tgv4f"
+      "organizations": "tgv4f"
     },
     {
       "rank": 125,
@@ -4323,7 +4323,7 @@
       "name": "eekhlassov",
       "contributions": 981,
       "avatarUrl": "https://avatars.githubusercontent.com/u/126846238?u=cd32731fe3c583f7f7c097972038ebcca1fe61a1&v=4&s=200",
-      "company": "",
+      "company": "asa-tech.kz",
       "organizations": ""
     },
     {
