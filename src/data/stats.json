@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:26:05.832Z",
+  "generatedAt": "2026-12-04T04:23:24.945Z",
   "countries": [
     {
       "slug": "worldwide",
@@ -257,6 +257,21 @@
       }
     },
     {
+      "slug": "poland",
+      "title": "Poland",
+      "flag": "🇵🇱",
+      "totalUsers": 118385,
+      "minFollowers": 89,
+      "rankedContributions": 501099,
+      "rankedUsers": 256,
+      "topUser": {
+        "login": "Dominic6018",
+        "name": "Dominik Lubański",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/305895616?u=14decf42d905997a261d9ec52808bc431820236b&v=4&s=200",
+        "contributions": 7232
+      }
+    },
+    {
       "slug": "south_korea",
       "title": "Republic of Korea",
       "flag": "🇰🇷",
@@ -269,21 +284,6 @@
         "name": "YeonGyu-Kim",
         "avatarUrl": "https://avatars.githubusercontent.com/u/11153873?u=568c08de254b942a8ec466fcba17f2a02cb68802&v=4&s=200",
         "contributions": 72248
-      }
-    },
-    {
-      "slug": "poland",
-      "title": "Poland",
-      "flag": "🇵🇱",
-      "totalUsers": 118155,
-      "minFollowers": 89,
-      "rankedContributions": 798130,
-      "rankedUsers": 256,
-      "topUser": {
-        "login": "PrzemyslawKlys",
-        "name": "Przemysław Kłys",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/15063294?u=103b5981a79c86b3c199b8e905ab39ba9088375c&v=4&s=200",
-        "contributions": 46082
       }
     },
     {
@@ -305,15 +305,15 @@
       "slug": "italy",
       "title": "Italy",
       "flag": "🇮🇹",
-      "totalUsers": 108743,
+      "totalUsers": 109243,
       "minFollowers": 104,
-      "rankedContributions": 785280,
+      "rankedContributions": 510789,
       "rankedUsers": 256,
       "topUser": {
-        "login": "fametrano",
-        "name": "Ferdinando Ametrano",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/3296421?u=a3e8d62a76cd5926c4351ccabc75237abb9652b2&v=4&s=200",
-        "contributions": 25921
+        "login": "rennf93",
+        "name": "Renzo Franceschini",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/45401804?u=4d5e089565c9cc02ce4f0dd8e09fd57a2331880c&v=4&s=200",
+        "contributions": 9939
       }
     },
     {
@@ -830,15 +830,15 @@
       "slug": "bulgaria",
       "title": "Bulgaria",
       "flag": "🇧🇬",
-      "totalUsers": 27304,
+      "totalUsers": 27330,
       "minFollowers": 28,
-      "rankedContributions": 330042,
+      "rankedContributions": 272934,
       "rankedUsers": 256,
       "topUser": {
-        "login": "zah",
-        "name": "zah",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/175462?u=e5829a3f2d1ada0fbf691b4fd4d96d1b27b37baa&v=4&s=200",
-        "contributions": 25947
+        "login": "braboj",
+        "name": "Branimir Georgiev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/66906831?u=be8fa61ae56e8bc71029174d6b70f8f656fbe157&v=4&s=200",
+        "contributions": 9986
       }
     },
     {
@@ -1070,15 +1070,15 @@
       "slug": "croatia",
       "title": "Croatia",
       "flag": "🇭🇷",
-      "totalUsers": 13054,
+      "totalUsers": 13070,
       "minFollowers": 12,
-      "rankedContributions": 256715,
+      "rankedContributions": 224995,
       "rankedUsers": 256,
       "topUser": {
-        "login": "lovrozagar",
-        "name": "Lovro Zagar",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/86857639?u=fb63a6b055a54b521c59ce60441867758af2f086&v=4&s=200",
-        "contributions": 14183
+        "login": "chefsale",
+        "name": "Sandi Fatic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3193842?u=f62b0e809968e8073663a946b37ca2bd6004677f&v=4&s=200",
+        "contributions": 6995
       }
     },
     {
@@ -1160,15 +1160,15 @@
       "slug": "slovakia",
       "title": "Slovakia",
       "flag": "🇸🇰",
-      "totalUsers": 10639,
+      "totalUsers": 10670,
       "minFollowers": 9,
-      "rankedContributions": 230622,
+      "rankedContributions": 236819,
       "rankedUsers": 256,
       "topUser": {
         "login": "tomasol",
         "name": "Tomáš Olvecký",
         "avatarUrl": "https://avatars.githubusercontent.com/u/492226?v=4&s=200",
-        "contributions": 9145
+        "contributions": 9205
       }
     },
     {
@@ -1340,15 +1340,15 @@
       "slug": "dominican_republic",
       "title": "Dominican Republic",
       "flag": "🇩🇴",
-      "totalUsers": 7414,
+      "totalUsers": 7437,
       "minFollowers": 9,
-      "rankedContributions": 160644,
+      "rankedContributions": 129926,
       "rankedUsers": 256,
       "topUser": {
-        "login": "eliasdlc",
-        "name": "Elias De La Cruz",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/175052665?v=4&s=200",
-        "contributions": 14065
+        "login": "pcbeingused33",
+        "name": "Alex Castillo González",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82875882?v=4&s=200",
+        "contributions": 7763
       }
     },
     {
@@ -1415,15 +1415,15 @@
       "slug": "angola",
       "title": "Angola",
       "flag": "🇦🇴",
-      "totalUsers": 6223,
+      "totalUsers": 6244,
       "minFollowers": 6,
-      "rankedContributions": 121783,
+      "rankedContributions": 87599,
       "rankedUsers": 256,
       "topUser": {
-        "login": "runtechx",
-        "name": "RunTech",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/278734461?u=689cc05f13c0d1c8101bff01f917298ea0b93141&v=4&s=200",
-        "contributions": 35152
+        "login": "Keybachira",
+        "name": "Aquiles_Bachira",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/189608125?u=064dc8c5a06139d44f5f537c77be950d9c6d6cdf&v=4&s=200",
+        "contributions": 4365
       }
     },
     {
@@ -1445,30 +1445,30 @@
       "slug": "el_salvador",
       "title": "El Salvador",
       "flag": "🇸🇻",
-      "totalUsers": 5350,
+      "totalUsers": 5364,
       "minFollowers": 4,
-      "rankedContributions": 120745,
+      "rankedContributions": 104592,
       "rankedUsers": 256,
       "topUser": {
-        "login": "b-mendoza",
-        "name": "Bryan Mendoza",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/69016561?u=77da5e68c2c0cce778a2c1bfff96634562b5add0&v=4&s=200",
-        "contributions": 10474
+        "login": "cativo23",
+        "name": "Carlos Cativo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/29267136?u=7c76c1649f2bbd16565530b087c76596fdf05345&v=4&s=200",
+        "contributions": 7001
       }
     },
     {
       "slug": "panama",
       "title": "Panama",
       "flag": "🇵🇦",
-      "totalUsers": 5033,
+      "totalUsers": 5054,
       "minFollowers": 2,
-      "rankedContributions": 458451,
+      "rankedContributions": 103714,
       "rankedUsers": 256,
       "topUser": {
-        "login": "AlejoBSmith",
-        "name": "Alejandro Von Chong",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/65981114?u=726063252baea9e18d8fca9d0380fad1f91d31d7&v=4&s=200",
-        "contributions": 318736
+        "login": "ElenaRevicheva",
+        "name": "Elena",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/112330081?u=61810f064f50275ffcdc101179c72234e9dfa2d0&v=4&s=200",
+        "contributions": 7090
       }
     },
     {
@@ -1610,15 +1610,15 @@
       "slug": "madagascar",
       "title": "Madagascar",
       "flag": "🇲🇬",
-      "totalUsers": 4527,
+      "totalUsers": 4546,
       "minFollowers": 4,
-      "rankedContributions": 177573,
+      "rankedContributions": 160586,
       "rankedUsers": 256,
       "topUser": {
-        "login": "josoavj",
-        "name": "Josoa Vonjiniaina",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/76913187?u=b2f0c42464ab51f7ab27cd0abda86a1dda17eae8&v=4&s=200",
-        "contributions": 8688
+        "login": "tonymushah",
+        "name": "Dirk Tony",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/95529016?u=21e00b924943db7940f1bc876348587bd5f52949&v=4&s=200",
+        "contributions": 6027
       }
     },
     {
@@ -1715,15 +1715,15 @@
       "slug": "senegal",
       "title": "Senegal",
       "flag": "🇸🇳",
-      "totalUsers": 3353,
+      "totalUsers": 3367,
       "minFollowers": 2,
-      "rankedContributions": 107779,
+      "rankedContributions": 107163,
       "rankedUsers": 256,
       "topUser": {
         "login": "traorecheikh",
         "name": "Cheikh Tidiane TRAORÉ",
         "avatarUrl": "https://avatars.githubusercontent.com/u/63582071?u=a0297f189bb2d5331f8a2c624db1c3c6933b33f7&v=4&s=200",
-        "contributions": 4232
+        "contributions": 4221
       }
     },
     {
@@ -1895,30 +1895,30 @@
       "slug": "sudan",
       "title": "Sudan",
       "flag": "🇸🇩",
-      "totalUsers": 2471,
+      "totalUsers": 2483,
       "minFollowers": 0,
-      "rankedContributions": 57972,
+      "rankedContributions": 51828,
       "rankedUsers": 256,
       "topUser": {
         "login": "davelee001",
         "name": "David Leek",
         "avatarUrl": "https://avatars.githubusercontent.com/u/209218865?u=b6277f59228bf52438cb9c461d1234d8655e0cf3&v=4&s=200",
-        "contributions": 5824
+        "contributions": 5822
       }
     },
     {
       "slug": "kurdistan",
       "title": "Kurdistan",
       "flag": "🏴",
-      "totalUsers": 2280,
+      "totalUsers": 2286,
       "minFollowers": 1,
-      "rankedContributions": 42858,
+      "rankedContributions": 43843,
       "rankedUsers": 256,
       "topUser": {
         "login": "Xoshbin",
         "name": "Khoshbin Ali Ahmed",
         "avatarUrl": "https://avatars.githubusercontent.com/u/1606070?u=c8cced12b85ec6fb1cbffc8d64517f48c08c6d04&v=4&s=200",
-        "contributions": 4852
+        "contributions": 4869
       }
     },
     {
@@ -2015,15 +2015,15 @@
       "slug": "macau",
       "title": "Macau",
       "flag": "🇲🇴",
-      "totalUsers": 1427,
+      "totalUsers": 1442,
       "minFollowers": 0,
-      "rankedContributions": 98401,
+      "rankedContributions": 75094,
       "rankedUsers": 256,
       "topUser": {
-        "login": "KRYPTON0078",
-        "name": "Magne Dina Neves",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/142139028?u=b6e2459bec00d50ba170b7c233c3067c41ff6bdd&v=4&s=200",
-        "contributions": 18216
+        "login": "sou350121",
+        "name": "KenSou",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/26254602?u=9be0ee38963940ed705845f8138c111dde6701b9&v=4&s=200",
+        "contributions": 6324
       }
     },
     {
@@ -2180,15 +2180,15 @@
       "slug": "south_sudan",
       "title": "South Sudan",
       "flag": "🇸🇸",
-      "totalUsers": 532,
+      "totalUsers": 538,
       "minFollowers": 0,
-      "rankedContributions": 47347,
+      "rankedContributions": 26346,
       "rankedUsers": 256,
       "topUser": {
-        "login": "BLAZeriSeRWyR",
-        "name": "BLAZeriSeRWyR",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/250561572?u=d414fb685d7c28e60ddbe2d2cf7145a00f7bc6ed&v=4&s=200",
-        "contributions": 21011
+        "login": "davelee001",
+        "name": "David Leek",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/209218865?u=b6277f59228bf52438cb9c461d1234d8655e0cf3&v=4&s=200",
+        "contributions": 5822
       }
     },
     {
