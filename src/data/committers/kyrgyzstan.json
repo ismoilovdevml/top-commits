@@ -2,7 +2,7 @@
   "country": "kyrgyzstan",
   "title": "Kyrgyzstan",
   "dataAsOf": "2026-12-09 10:37:41 +0000",
-  "fetchedAt": "2026-12-09T16:52:35.699Z",
+  "fetchedAt": "2026-12-10T18:21:40.052Z",
   "public": [
     {
       "rank": 1,
@@ -470,7 +470,7 @@
       "contributions": 352,
       "avatarUrl": "https://avatars.githubusercontent.com/u/174198818?u=53b850ecc0f2fbcd7f54512505981627847f05b7&v=4&s=200",
       "company": "@aitsolutions",
-      "organizations": ""
+      "organizations": "llm-d"
     },
     {
       "rank": 53,
@@ -2425,7 +2425,7 @@
       "contributions": 6813,
       "avatarUrl": "https://avatars.githubusercontent.com/u/174198818?u=53b850ecc0f2fbcd7f54512505981627847f05b7&v=4&s=200",
       "company": "@aitsolutions",
-      "organizations": ""
+      "organizations": "llm-d"
     },
     {
       "rank": 14,
