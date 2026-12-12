@@ -2,7 +2,7 @@
   "country": "turkmenistan",
   "title": "Turkmenistan",
   "dataAsOf": "2026-12-09 14:29:22 +0000",
-  "fetchedAt": "2026-12-11T19:43:05.927Z",
+  "fetchedAt": "2026-12-12T18:22:20.086Z",
   "public": [
     {
       "rank": 1,
@@ -136,7 +136,7 @@
       "name": "Eliot",
       "contributions": 342,
       "avatarUrl": "https://avatars.githubusercontent.com/u/281608528?u=8130acb63c5c0c2cd13a9e9147f00243314cd7b6&v=4&s=200",
-      "company": "",
+      "company": "BotForge",
       "organizations": ""
     },
     {
@@ -2802,7 +2802,7 @@
       "name": "Eliot",
       "contributions": 694,
       "avatarUrl": "https://avatars.githubusercontent.com/u/281608528?u=8130acb63c5c0c2cd13a9e9147f00243314cd7b6&v=4&s=200",
-      "company": "",
+      "company": "BotForge",
       "organizations": ""
     },
     {
