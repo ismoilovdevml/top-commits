@@ -2,7 +2,7 @@
   "country": "uzbekistan",
   "title": "Uzbekistan",
   "dataAsOf": "2026-12-09 15:23:02 +0000",
-  "fetchedAt": "2026-12-12T18:21:38.449Z",
+  "fetchedAt": "2026-12-13T17:52:09.219Z",
   "public": [
     {
       "rank": 1,
@@ -92,7 +92,7 @@
       "contributions": 2978,
       "avatarUrl": "https://avatars.githubusercontent.com/u/107093598?u=4f1f2877ac8e5e5daad306c75cebf6ce0dd5406e&v=4&s=200",
       "company": "Ucell",
-      "organizations": "voicelab-uz, bristleconelab"
+      "organizations": "bristleconelab"
     },
     {
       "rank": 11,
@@ -1990,7 +1990,7 @@
       "name": "Azamat Yakubbaev",
       "contributions": 148,
       "avatarUrl": "https://avatars.githubusercontent.com/u/81963946?u=54b034826b041f9ab86093f7f843755eed4214b7&v=4&s=200",
-      "company": "Datalife",
+      "company": "@Data-Life",
       "organizations": ""
     },
     {
@@ -2884,7 +2884,7 @@
       "contributions": 3911,
       "avatarUrl": "https://avatars.githubusercontent.com/u/107093598?u=4f1f2877ac8e5e5daad306c75cebf6ce0dd5406e&v=4&s=200",
       "company": "Ucell",
-      "organizations": "voicelab-uz, bristleconelab"
+      "organizations": "bristleconelab"
     },
     {
       "rank": 65,
@@ -3477,7 +3477,7 @@
       "name": "Azamat Yakubbaev",
       "contributions": 2294,
       "avatarUrl": "https://avatars.githubusercontent.com/u/81963946?u=54b034826b041f9ab86093f7f843755eed4214b7&v=4&s=200",
-      "company": "Datalife",
+      "company": "@Data-Life",
       "organizations": ""
     },
     {
