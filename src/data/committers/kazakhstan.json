@@ -2,7 +2,7 @@
   "country": "kazakhstan",
   "title": "Kazakhstan",
   "dataAsOf": "2026-12-27 01:05:18 +0000",
-  "fetchedAt": "2026-12-28T11:39:30.586Z",
+  "fetchedAt": "2026-12-29T11:07:44.469Z",
   "public": [
     {
       "rank": 1,
@@ -352,7 +352,7 @@
       "name": "Rodion Mostovoi",
       "contributions": 1275,
       "avatarUrl": "https://avatars.githubusercontent.com/u/36400912?u=d691c2dd23876d32da47ad027521eb0df18c14a9&v=4&s=200",
-      "company": "@CodeAlive-AI",
+      "company": "ARAI.build · @CodeAlive-AI",
       "organizations": "CodeAlive-AI"
     },
     {
@@ -2316,7 +2316,7 @@
       "name": "Rodion Mostovoi",
       "contributions": 19958,
       "avatarUrl": "https://avatars.githubusercontent.com/u/36400912?u=d691c2dd23876d32da47ad027521eb0df18c14a9&v=4&s=200",
-      "company": "@CodeAlive-AI",
+      "company": "ARAI.build · @CodeAlive-AI",
       "organizations": "CodeAlive-AI"
     },
     {
